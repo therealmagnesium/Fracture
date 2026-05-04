@@ -1,0 +1,1 @@
+draw_sprite_ext(sprite_index, image_index, self.x, self.y, image_xscale * self.face, image_yscale, image_angle, image_blend, image_alpha);

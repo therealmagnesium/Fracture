@@ -1,0 +1,1 @@
+self.hide_restart_text = true;

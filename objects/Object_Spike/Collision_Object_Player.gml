@@ -1,0 +1,1 @@
+other.total_health -= 100;
